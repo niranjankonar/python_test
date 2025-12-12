@@ -1,0 +1,8 @@
+{
+  "school_name": "ABC Primary",
+  "location": "London",
+  "students": [
+    {"name": "Tom", "grade": 66},
+    {"name": "James", "grade": 80}
+  ]
+}
